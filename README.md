@@ -1,20 +1,28 @@
-# ALPHA BUSINESS — Portal de Projectos
+# Portal de Projectos — Alpha Business
 
-Portal central para apresentar os projectos da ALPHA BUSINESS.
+Portal central para organizar e apresentar as marcas e projectos.
 
 **Portal:** https://carlosvilarinho99-byte.github.io/Carlos-/
 
-## Projectos
-- Website institucional: /empresa/
-- Alpha Business — projecto digital: /alpha-business/
-- Se Acabou Tem Mais: /se-acabou-tem-mais/
-- Conecta Sem Limite: /conecta-sem-limite/
-- JARVIS: /jarvis/
-- Summit Business & Investment: /sbi-summit/
+## Ordem de prioridade
 
-## Documentos
-Catálogo PDF: /documentos/catalogo-projetos-alpha-business.pdf
+1. **Se Acabou Tem Mais** — prioridade principal: finalizar a experiência de moda/streetwear, preservar fotografias e identidade visual, organizar coleções/produtos e validar o contacto/encomenda por WhatsApp.
+2. **Alpha Business** — projecto empresarial e tecnológico.
+3. **Conecta Sem Limite** — conectividade e soluções tecnológicas.
+4. **JARVIS** — assistente digital.
+5. **Summit Business & Investment** — projecto de negócios.
 
-Nota: o ZIP recebido contém páginas HTML e não inclui PDFs originais adicionais. Os ficheiros completos de cada projecto ainda precisam de ser publicados nas respectivas pastas; o site institucional anterior foi preservado em /empresa/.
+## Endereços dos projectos
 
-WhatsApp: +244 935 210 617
+- Se Acabou Tem Mais: `/se-acabou-tem-mais/`
+- Alpha Business: `/alpha-business/`
+- Conecta Sem Limite: `/conecta-sem-limite/`
+- JARVIS: `/jarvis/`
+- Summit Business & Investment: `/sbi-summit/`
+- Website institucional existente: `/empresa/`
+
+## Estado de publicação
+
+O portal central foi reorganizado para destacar Se Acabou Tem Mais. A publicação integral das versões finais dos cinco websites, incluindo imagens e restantes ficheiros de cada projecto, ainda requer sincronizar o pacote completo de desenvolvimento para este repositório. Não considerar os endereços individuais como versões finais até essa sincronização e validação.
+
+WhatsApp Alpha Business: +244 935 210 617
