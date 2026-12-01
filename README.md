@@ -1,15 +1,20 @@
-# ALFA BUSINESS — Website institucional
+# ALPHA BUSINESS — Portal de Projectos
 
-Website institucional estático da ALFA BUSINESS, em português, preparado para GitHub Pages.
+Portal central para apresentar os projectos da ALPHA BUSINESS.
 
-## Publicação
-O workflow em `.github/workflows/pages.yml` publica automaticamente o conteúdo da raiz do ramo `main` sempre que houver um novo commit.
+**Portal:** https://carlosvilarinho99-byte.github.io/Carlos-/
 
-Endereço esperado do projecto:
-https://carlosvilarinho99-byte.github.io/Carlos-/
+## Projectos
+- Website institucional: /empresa/
+- Alpha Business — projecto digital: /alpha-business/
+- Se Acabou Tem Mais: /se-acabou-tem-mais/
+- Conecta Sem Limite: /conecta-sem-limite/
+- JARVIS: /jarvis/
+- Summit Business & Investment: /sbi-summit/
 
-## Contacto
+## Documentos
+Catálogo PDF: /documentos/catalogo-projetos-alpha-business.pdf
+
+Nota: o ZIP recebido contém páginas HTML e não inclui PDFs originais adicionais. Os ficheiros completos de cada projecto ainda precisam de ser publicados nas respectivas pastas; o site institucional anterior foi preservado em /empresa/.
+
 WhatsApp: +244 935 210 617
-
-## Antes de divulgar
-Confirmar e substituir os campos marcados com `[EDITAR]`, incluindo email, horário, redes sociais, cobertura de atendimento e dados comerciais de pagamento. Os botões WhatsApp abrem uma conversa; não existe processamento automático de pagamentos integrado.
