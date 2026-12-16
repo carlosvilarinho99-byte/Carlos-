@@ -2,7 +2,7 @@
 set -euo pipefail
 
 REPO_URL="https://github.com/thtbee/nectarlink.git"
-NectarLink_COMMIT="aee6d19699d313cef4d4d2306743eb1d14a256a9"
+RELEASE_TAG="v0.1.7"
 DEST="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/src"
 
 if ! command -v git >/dev/null 2>&1; then
@@ -16,11 +16,11 @@ if [ -e "$DEST" ]; then
   exit 1
 fi
 
-git clone --no-checkout "$REPO_URL" "$DEST"
-git -C "$DEST" checkout --detach "$NectarLink_COMMIT"
+git clone --depth 1 --branch "$RELEASE_TAG" "$REPO_URL" "$DEST"
+rm -rf "$DEST/.git"
 
 echo
-echo "Código-fonte NectarLink obtido com sucesso."
+echo "Código-fonte NectarLink $RELEASE_TAG obtido com sucesso."
 echo "Pasta: $DEST"
-echo "Commit: $NectarLink_COMMIT"
-echo "Segue a documentação oficial para compilar e instalar: https://github.com/thtbee/nectarlink"
+echo "Consulta os avisos de licença e o guia oficial antes de compilar ou redistribuir."
+echo "Instalação: https://nectarlink.org/docs/getting-started"
