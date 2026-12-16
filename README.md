@@ -26,3 +26,7 @@ Portal central para organizar e apresentar as marcas e projectos.
 O portal central foi reorganizado para destacar Se Acabou Tem Mais. A publicação integral das versões finais dos cinco websites, incluindo imagens e restantes ficheiros de cada projecto, ainda requer sincronizar o pacote completo de desenvolvimento para este repositório. Não considerar os endereços individuais como versões finais até essa sincronização e validação.
 
 WhatsApp Alpha Business: +244 935 210 617
+
+## Aplicações externas
+
+- **NectarLink** — código-fonte open-source e instruções para obter a versão de referência: [external/nectarlink](external/nectarlink/README.md). O código completo é obtido do repositório oficial através do script indicado nessa página; não faz parte do website publicado no GitHub Pages.
